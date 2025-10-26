@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>BiLL Spitter</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <div class="main">
+        <h1>Bill Splitter</h1>
+        <div class="sub">
+            <div class="Cantain">
+                <div class="bill">
+                    <label for="bill">Bill</label>
+                    <div id="input">
+                        <input type="text" placeholder="130.0" id="f-bill">
+                    </div>
+                </div>
+
+                <div class="tip">
+                    <label for="tip"> Select tip %</label>
+                    <div class="tip-box">
+                        <button id="one">10</button>
+                        <button id="two">20</button>
+                        <button id="three">30</button>
+                        <button id="four">40</button>
+                        <button id="five">50</button>
+                        <button id="six">60</button>
+                    </div>
+                </div>
+
+                <div class="people">
+                    <div class="label">
+                        <label for="people" id="people">Number of People</label>
+                        <label for="warning" id="warning">People can't be 0</label>
+                    </div>
+                    <div id="last-input">
+                        <input type="text" name="" id="final-p" placeholder="0" >
+
+                    </div>
+                </div>
+            </div>
+            <div class="finalBill">
+                <div class="v">
+                <div class="Tip-amout">
+                    <label>Tip Amount </label>
+                    <div class="Final-tip">
+                        <h2 id="Final-tip">000 <span class="tip-span">RS</span> </h2>
+                    </div>
+                </div>
+                <div class="final-amout">
+                    <label for="final">Bill per person</label>
+                    <div class="Final-tip">
+                    <h2 id="Final-bill_amout">0000 <span class="tip-span">RS</span> </h2>
+                    </div>
+                </div>
+                 
+                <button onclick="Check()" id="check">Check</button>
+                <button onclick="reset()" id="resest">Reset</button>
+            </div>
+           
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+
+</html>

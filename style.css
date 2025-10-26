@@ -1,0 +1,1357 @@
+* {
+    padding: 0;
+    margin: 0;
+}
+
+html,
+body {
+    height: 100%;
+    width: 100%;
+}
+
+.main {
+    height: 100%;
+    width: 100%;
+    background-color: rgb(105, 136, 123);
+}
+
+.main h1 {
+    text-align: center;
+    font-size: 75px;
+    padding: 20px;
+    color: rgb(40, 24, 24);
+    font-weight:bolder;
+    font-family:'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    -webkit-text-stroke: 1px rgb(255, 255, 255);
+
+}
+
+.sub {
+    height: 60vh;
+    width: 70vw;
+    background-color: rgb(204, 241, 245);
+    border: none;
+    outline: none;
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-radius: 24px;
+
+}
+
+.Cantain {
+    height: 50vh;
+    width: 35vw;
+    border: solid 2px black;
+    margin: 30px;
+    background-color: rgb(204, 241, 245);
+    border-radius: 24px;
+    border: none;
+    outline: none;
+
+}
+
+
+
+.bill {
+    margin-top: 20px;
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+    padding-left: 20px;
+
+}
+
+.bill label {
+    font-size: 20px;
+    font-weight: bold;
+    color: rgb(50, 48, 48);
+}
+
+#input {
+    height: 5vh;
+    background-color: rgb(206, 238, 227);
+    border: solid 2px rgb(125, 230, 198);
+    outline: none;
+    border-radius: 10px;
+}
+
+#input::before {
+    content: " RS ";
+    color: black;
+    font-size: 22px;
+    margin: 10px;
+    padding-top: 7px;
+
+}
+
+#input:hover {
+    border: solid 2px rgb(63, 159, 131);
+}
+
+#input input {
+    height: 5vh;
+    border: none;
+    outline: none;
+    background-color: rgb(206, 238, 227);
+    border-radius: 10px;
+    position: absolute;
+    left: 16%;
+    text-align: end;
+    padding-right: 20px;
+    font-size: 20px;
+    color: black;
+    font-weight: bold;
+}
+
+#input input::placeholder {
+    font-size: 20px;
+    color: black;
+    font-weight: bold;
+}
+
+.tip {
+    margin-top: 20px;
+    margin-left: 15px;
+}
+
+.tip label {
+    font-size: 20px;
+    font-weight: bold;
+    color: rgb(56, 55, 55);
+}
+
+.tip-box {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    margin-top: 10px;
+    gap: 5px;
+    height: 10vh;
+    padding-left: 25px;
+    text-align: center;
+}
+.tip-box button{
+     background-color: rgb(70, 215, 203);
+    width: 100px;
+    padding-top: 4px;
+    padding-bottom: 4px;
+    border: solid rgb(8, 72, 65) 1px;
+    border-radius: 6px;
+    font-size: 20px;
+    font-weight: bold;
+    color: rgb(24, 50, 40)
+}
+
+.tip-box button::after{
+    content: "%";
+    font-size: 20px;
+    font-weight: bold;
+}
+.tip-box button:hover{
+    background-color: rgb(20, 53, 40);
+    color: white;
+    border: solid rgb(193, 224, 220) 1px;
+}
+
+.people {
+    margin-top: 25px;
+    margin-left: 20px;
+}
+
+.label {
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 15px;
+
+}
+
+#people {
+    color: rgb(40, 39, 39);
+    font-size: 20px;
+    font-weight: bold;
+}
+
+#warning {
+    color: red;
+    font-size: 20px;
+}
+
+#last-input {
+    border: solid black 2px;
+    height: 5vh;
+    padding-top: 2px;
+    border-radius: 10px;
+    background-color: rgb(206, 238, 227);
+    padding-bottom: 2px;
+    border: solid 2px rgb(125, 230, 198);
+    padding-left: 10px;
+
+
+}
+
+#last-input:hover {
+    border: solid 2px rgb(63, 159, 131);
+}
+
+#last-input::before {
+    content: " 👤 ";
+    font-size: 23px;
+
+}
+
+#final-p {
+    position: absolute;
+    left: 15%;
+    text-align: end;
+    height: 4vh;
+    margin-top: 2px;
+    margin-bottom: 5px;
+    font-size: 25px;
+    padding-right: 6px;
+    border: none;
+    outline: none;
+    background-color: rgb(206, 238, 227)
+}
+
+#final-p::placeholder {
+    font-size: 25px;
+    color: rgb(14, 63, 49);
+    font-weight: bold;
+    background-color: rgb(206, 238, 227);
+}
+
+.finalBill {
+    height: 50vh;
+    width: 35vw;
+    border: none;
+    outline: none;
+    margin: 30px;
+    background-color: rgb(8, 106, 105);
+    border-radius: 24px;
+
+}
+
+.Tip-amout {
+    height: 12vh;
+    margin: 30px;
+}
+
+.final-amout {
+    height: 12vh;
+    margin: 30px;
+}
+
+.Tip-amout label {
+    font-size: 25px;
+    color: rgb(140, 235, 227);
+    font-weight: bolder;
+}
+
+#Final-tip {
+    font-size: 60px;
+    color: rgb(143, 210, 158);
+    padding-left: 100px;
+}
+
+#Final-bill_amout {
+    font-size: 60px;
+    color: rgb(143, 210, 158);
+    padding-left: 100px;
+}
+
+.tip-span {
+    font-size: 20px;
+}
+
+.final-amout label {
+    font-size: 25px;
+    font-weight: bolder;
+    color: rgb(140, 235, 227);
+}
+.v{
+    padding-left:50px ;
+}
+button {
+    padding-top: 10px;
+    padding-left: 30px;
+    padding-right: 30px;
+    padding-bottom: 10px;
+    font-size: 18px;
+    background-color: rgb(28, 69, 64);
+    outline: none;
+    border: none;
+    color: rgb(14, 22, 17);
+    border-radius: 10px;
+    font-weight: bolder;
+    color: white;
+}
+
+button:hover {
+    background-color: rgb(48, 104, 54);
+    color: whitesmoke;
+    border: white solid 2px;
+}
+
+#check {
+    position: relative;
+    top: 5%;
+    left: 30%;
+  
+}
+
+#resest {
+      position: relative;
+    top: 5%;
+    left: 30%;
+      display: none;
+}
+
+@media only screen and (max-width:1427px){
+ 
+
+.main h1 {
+    font-size: 70px;
+    padding-bottom: 50px;
+}
+
+.sub {
+    height: 65vh;
+    width: 70vw;
+    margin-top: 45px;
+}
+
+.Cantain {
+    height: 60vh;
+    width: 35vw;
+}
+.bill {
+    margin-top: 20px;
+}
+
+.bill label {
+    font-size: 20px;
+
+}
+
+#input {
+    height: 5vh;
+}
+
+#input::before {
+    font-size: 18px;
+}
+
+#input input {
+    height: 5vh;
+    font-size:18px;
+}
+
+#input input::placeholder {
+    font-size: 18px;
+}
+
+.tip {
+    margin-top: 15px;
+}
+
+.tip label {
+    font-size: 20px;
+}
+
+.tip-box {
+    margin-top: 10px;
+    gap: 6px;
+    height: 10vh;
+   
+}
+.tip-box button{
+    width: 100px;
+    padding-top: 4px;
+    padding-bottom: 4px;
+    font-size: 20px;
+    font-size: 18px;
+    
+}
+
+.tip-box button::after{
+    font-size: 18px;
+
+}
+
+.people {
+    margin-top: 30px;
+}
+
+.label {
+    margin-bottom: 10px;
+
+}
+
+#people {
+    font-size: 20px;
+   
+}
+#warning {
+    font-size: 20px;
+}
+
+#last-input {
+    height: 5vh;
+    padding-top: 2px;
+    padding-bottom: 2px;
+
+
+}
+
+
+#last-input::before {
+    content: " 👤 ";
+    font-size: 18px;
+
+}
+
+#final-p {
+    left: 15%;
+    text-align: end;
+    height: 4vh;
+    font-size: 20px;
+    padding-right: 6px;
+}
+
+#final-p::placeholder {
+    font-size: 20px;
+}
+
+.finalBill {
+    height: 55vh;
+    width: 35vw;
+}
+
+.Tip-amout {
+    height: 12vh;
+    margin: 30px;
+}
+
+.final-amout {
+    height: 12vh;
+    margin: 30px;
+}
+
+.Tip-amout label {
+    font-size: 22px;
+}
+
+#Final-tip {
+    font-size: 50px;
+}
+
+#Final-bill_amout {
+    font-size: 50px;
+}
+
+.tip-span {
+    font-size: 20px;
+}
+
+.final-amout label {
+    font-size: 20px;
+  
+}
+.v{
+    padding-left:50px ;
+}
+button {
+    padding-top: 10px;
+    padding-left: 30px;
+    padding-right: 30px;
+    padding-bottom: 10px;
+    font-size: 18px;
+}
+
+#check {
+    position: relative;
+    top: 5%;
+    left: 30%;
+  
+}
+
+#resest {
+      position: relative;
+    top: 5%;
+    left: 30%;
+      display: none;
+}
+}
+
+@media only screen and (max-width:1227px){
+ 
+.Cantain {
+    height: 60vh;
+    width: 40vw;
+}
+
+
+#Final-tip {
+    font-size: 50px;
+    margin-left: -60px;
+}
+
+#Final-bill_amout {
+    font-size: 50px;
+     margin-left: -60px;
+}
+
+.tip-span {
+    font-size: 20px;
+   
+}
+
+#check {
+    position: relative;
+    top: 5%;
+    left: 22%;
+   /* display: none; */
+}
+}
+
+
+
+@media only screen and (max-width:1090px){
+ 
+.Cantain {
+    height: 60vh;
+    width: 40vw;
+}
+.sub {
+    height: 70vh;
+    width: 80vw;
+}
+#Final-tip {
+    font-size: 45px;
+    margin-left: -60px;
+}
+
+#Final-bill_amout {
+    font-size: 45px;
+     margin-left: -60px;
+}
+
+.tip-span {
+    font-size: 16px;
+   
+}
+
+#check {
+    position: relative;
+    top: 5%;
+    left: 22%;
+   /* display: none; */
+}
+
+.v{
+    padding-left:30px ;
+}
+#resest {
+      position: relative;
+    top: 5%;
+    left: 22%;
+      /* display: none; */
+}
+}
+
+
+@media only screen and (max-width:1015px){
+ 
+
+.main h1 {
+    font-size: 55px;
+    padding-bottom: 20px;
+}
+
+.sub {
+    height: 70vh;
+    width: 80vw;
+    margin-top: 35px;
+}
+
+.Cantain {
+    height: 60vh;
+    width: 40vw;
+}
+.bill {
+    margin-top: 20px;
+}
+
+.bill label {
+    font-size: 18px;
+
+}
+
+#input {
+    height: 6vh;
+    padding-top: 2px;
+}
+
+}
+
+
+@media only screen and (max-width:930px){
+ 
+body,html{
+   background-color: rgb(105, 136, 123);
+}
+
+.main h1 {
+    font-size: 70px;
+    padding-bottom: 50px;
+}
+
+.sub {
+    height: 100vh;
+    width: 45vw;
+    margin-top: 120px;
+    flex-direction: column;
+}
+
+.Cantain {
+    height: 100vh;
+    width: 40vw;
+}
+.bill {
+    width: 80%;
+    margin-top: 10px;
+}
+
+.bill label {
+    font-size: 16px;
+
+}
+
+#input {
+    height: 5vh;
+}
+
+#input::before {
+    font-size: 16px;
+}
+
+#input input {
+    height: 5vh;
+    font-size:16px;
+    left:40%;
+    width: 30%;
+}
+
+#input input::placeholder {
+    font-size: 16px;
+}
+
+.tip {
+    margin-top: 15px;
+}
+
+.tip label {
+    font-size: 16px;
+}
+
+.tip-box {
+    margin-top: 10px;
+    gap: 6px;
+    height: 8vh;
+    width: 80%;
+    margin-left: -14px;
+   
+}
+.tip-box button{
+    width: 90px;
+    padding-top: 4px;
+    padding-bottom: 4px;
+    font-size: 16px;
+    
+}
+.tip-box button::after{
+    font-size: 16px;
+
+}
+
+.people {
+    margin-top: 35px;
+    width: 80%;
+}
+
+.label {
+    margin-bottom: 10px;
+}
+
+#people {
+    font-size: 16px;
+   
+}
+#warning {
+    font-size: 16px;
+}
+
+#last-input {
+    height: 5vh;
+    padding-top: 2px;
+    padding-bottom: 2px;
+    width: 96%;
+
+
+}
+
+
+#last-input::before {
+    content: " 👤 ";
+    font-size: 16px;
+
+}
+
+#final-p {
+    left: 50%;
+    width: 20%;
+    text-align: end;
+    height: 4vh;
+    font-size: 16px;
+    padding-right: 6px;
+}
+
+#final-p::placeholder {
+    font-size: 10px;
+}
+
+.finalBill {
+    margin-top: -15px;
+    height: 65%;
+    width: 35vw;
+}
+
+.Tip-amout {
+    height: 10vh;
+    margin: 10px;
+}
+
+.final-amout {
+    height: 10vh;
+    margin: 10px;
+}
+
+.Tip-amout label {
+    font-size: 16px;
+}
+
+#Final-tip {
+    font-size: 30px;
+}
+
+#Final-bill_amout {
+    font-size: 30px;
+}
+
+.tip-span {
+    font-size: 30px;
+}
+
+.final-amout label {
+    font-size: 16px;
+  
+}
+.v{
+    padding-left:40px ;
+    height:35vh;
+}
+button {
+    padding-top: 5px;
+    padding-left: 30px;
+    padding-right: 30px;
+    padding-bottom: 5px;
+    font-size: 16px;
+}
+
+#check {
+    position: absolute;
+    top: 85%;
+    left: 35%;
+  
+}
+
+#resest {
+      position: absolute;
+    top: 85%;
+    left: 35%;
+  
+      display: none;
+}
+}
+@media only screen and (max-width:740px){
+ 
+
+.main h1 {
+    font-size: 60px;
+}
+
+
+
+.tip-box {
+    margin-top: 10px;
+    gap: 6px;
+    height: 8vh;
+    width: 60%;
+    margin-left: -20px;
+   
+}
+.tip-box button{
+    width: 70px;
+    padding-top: 4px;
+    padding-bottom: 4px;
+    font-size: 16px;
+    
+}
+}
+
+@media only screen and (max-width:640px){
+ 
+body,html{
+   background-color: rgb(105, 136, 123);
+}
+
+.main h1 {
+    font-size: 70px;
+    padding-bottom: 50px;
+}
+
+.sub {
+    height: 100vh;
+    width: 60vw;
+    margin-top: 120px;
+    flex-direction: column;
+}
+
+.Cantain {
+    height: 100vh;
+    width: 50vw;
+    /* margin-left: -10px; */
+}
+
+.tip-box {
+    margin-top: 10px;
+    gap: 6px;
+    height: 8vh;
+    width: 70%;
+    margin-left: -16px;
+   
+}
+.tip-box button{
+    width: 80px;
+    padding-top: 4px;
+    padding-bottom: 4px;
+    font-size: 16px;
+    
+}
+
+.people {
+    margin-top: 35px;
+    width: 80%;
+}
+
+
+
+.finalBill {
+    margin-top: -15px;
+    height: 65%;
+    width: 45vw;
+}
+
+}
+
+@media only screen and (max-width:580px){
+ 
+.main h1 {
+    font-size: 45px;
+    padding-bottom: 50px;
+}
+
+.sub {
+    height: 100vh;
+    width: 80vw;
+    margin-top: 120px;
+    flex-direction: column;
+}
+
+.Cantain {
+    height: 100vh;
+    width: 75vw;
+}
+
+.finalBill {
+    margin-top: -15px;
+    height: 65%;
+    width: 75vw;
+}
+
+}
+
+@media only screen and (max-width:420px){
+ 
+.main{
+     background-color: rgb(204, 241, 245)
+}
+
+.main h1 {
+    font-size: 35px;
+    color: rgb(172, 117, 117);
+    padding-bottom: 50px;
+    -webkit-text-stroke: 1px rgb(29, 3, 3);
+}
+
+.sub {
+    height: 100vh;
+    width: 100vw;
+    margin-top: 70px;
+    flex-direction: column;
+}
+
+.Cantain {
+    height: 100vh;
+    width: 80vw;
+}
+.bill {
+    width: 80%;
+    margin-top: 10px;
+}
+
+.bill label {
+    font-size: 14px;
+
+}
+
+#input {
+    height: 5vh;
+}
+
+#input::before {
+    font-size: 14px;
+}
+
+#input input {
+    height: 5vh;
+    font-size:14px;
+    left:40%;
+    width: 30%;
+}
+
+#input input::placeholder {
+    font-size: 14px;
+}
+
+.tip {
+    margin-top: 15px;
+}
+
+.tip label {
+    font-size: 14px;
+}
+
+.tip-box {
+    margin-top: 10px;
+    gap: 6px;
+    height: 8vh;
+    margin-left: -10;
+    width: 80%;
+
+   
+}
+.tip-box button{
+    width: 80px;
+    padding-top: 4px;
+    padding-bottom: 4px;
+    font-size: 14px;
+    
+}
+.tip-box button::after{
+    font-size: 14px;
+
+}
+
+.people {
+    margin-top: 35px;
+    width: 80%;
+}
+
+.label {
+    margin-bottom: 10px;
+}
+
+#people {
+    font-size: 14px;
+   
+}
+#warning {
+    font-size: 14px;
+}
+
+#last-input {
+    height: 5vh;
+    padding-top: 2px;
+    padding-bottom: 2px;
+    width: 95%;
+
+
+}
+#last-input::before {
+    content: " 👤 ";
+    font-size: 14px;
+
+}
+
+#final-p {
+    left: 50%;
+    width: 20%;
+    text-align: end;
+    height: 4vh;
+    font-size: 14px;
+    padding-right: 6px;
+}
+
+#final-p::placeholder {
+    font-size: 14px;
+}
+
+.finalBill {
+    margin-top: -15px;
+    height: 65%;
+    width: 70vw;
+}
+
+.Tip-amout {
+    height: 10vh;
+    margin: 10px;
+}
+
+.final-amout {
+    height: 10vh;
+    margin: 10px;
+}
+
+.Tip-amout label {
+    font-size: 14px;
+}
+
+#Final-tip {
+    font-size: 30px;
+}
+
+#Final-bill_amout {
+    font-size: 30px;
+}
+
+.tip-span {
+    font-size: 14px;
+}
+
+.final-amout label {
+    font-size: 14px;
+  
+}
+.v{
+    padding-left:40px ;
+    height:35vh;
+    
+}
+button {
+    padding-top: 5px;
+    padding-left: 30px;
+    padding-right: 30px;
+    padding-bottom: 5px;
+    font-size: 14px;
+}
+
+#check {
+    position: absolute;
+    top: 85%;
+    left: 35%;
+  
+}
+
+#resest {
+      position: absolute;
+    top: 85%;
+    left: 35%;
+  
+      display: none;
+}
+}
+@media only screen and (max-width:340px){
+ 
+
+
+
+
+.tip-box {
+    margin-top: 10px;
+    gap: 5px;
+    height: 8vh;
+    margin-left: -20;
+    width: 70%;
+
+   
+}
+.tip-box button{
+    width: 70px;
+    padding-top: 4px;
+    padding-bottom: 4px;
+    font-size: 14px;
+    
+}
+.tip-box button::after{
+    font-size: 14px;
+
+}
+
+.people {
+    margin-top: 35px;
+    width: 80%;
+}
+
+.label {
+    margin-bottom: 10px;
+}
+
+#people {
+    font-size: 13px;
+   
+}
+#warning {
+    font-size: 13px;
+}
+
+#last-input {
+    height: 5vh;
+    padding-top: 2px;
+    padding-bottom: 2px;
+    width: 95%;
+
+
+}
+#last-input::before {
+    content: " 👤 ";
+    font-size: 14px;
+
+}
+
+#final-p {
+    left: 50%;
+    width: 20%;
+    text-align: end;
+    height: 4vh;
+    font-size: 14px;
+    padding-right: 6px;
+}
+
+#final-p::placeholder {
+    font-size: 14px;
+}
+
+.finalBill {
+    margin-top: -15px;
+    height: 65%;
+    width: 70vw;
+}
+
+.Tip-amout {
+    height: 10vh;
+    margin: 10px;
+}
+
+.final-amout {
+    height: 10vh;
+    margin: 10px;
+}
+
+.Tip-amout label {
+    font-size: 14px;
+}
+
+#Final-tip {
+    font-size: 30px;
+}
+
+#Final-bill_amout {
+    font-size: 30px;
+}
+
+.tip-span {
+    font-size: 14px;
+}
+
+.final-amout label {
+    font-size: 14px;
+  
+}
+.v{
+    padding-left:40px ;
+    height:35vh;
+    
+}
+button {
+    padding-top: 5px;
+    padding-left: 30px;
+    padding-right: 30px;
+    padding-bottom: 5px;
+    font-size: 14px;
+}
+
+#check {
+    position: absolute;
+    top: 85%;
+    left: 35%;
+  
+}
+
+#resest {
+      position: absolute;
+    top: 85%;
+    left: 35%;
+  
+      display: none;
+}
+}
+@media only screen and (max-width:299px){
+ 
+
+
+
+
+.tip-box {
+    margin-top: 10px;
+    gap: 5px;
+    height: 8vh;
+    margin-left: -40;
+    width: 60%;
+
+   
+}
+.tip-box button{
+    width: 50px;
+    padding-top: 4px;
+    padding-bottom: 4px;
+    font-size: 12px;
+    
+}
+.tip-box button::after{
+    font-size: 14px;
+
+}
+
+.people {
+    margin-top: 35px;
+    width: 80%;
+}
+
+.label {
+    margin-bottom: 10px;
+}
+
+#people {
+    font-size: 11px;
+   
+}
+#warning {
+    font-size: 11px;
+}
+
+#last-input {
+    height: 5vh;
+    padding-top: 2px;
+    padding-bottom: 2px;
+    width: 95%;
+
+
+}
+#last-input::before {
+    content: " 👤 ";
+    font-size: 14px;
+
+}
+
+#final-p {
+    left: 50%;
+    width: 20%;
+    text-align: end;
+    height: 4vh;
+    font-size: 14px;
+    padding-right: 6px;
+}
+
+#final-p::placeholder {
+    font-size: 14px;
+}
+
+.finalBill {
+    margin-top: -15px;
+    height: 65%;
+    width: 70vw;
+}
+
+.Tip-amout {
+    height: 10vh;
+    margin: 10px;
+}
+
+.final-amout {
+    height: 10vh;
+    margin: 10px;
+}
+
+.Tip-amout label {
+    font-size: 14px;
+}
+
+#Final-tip {
+    font-size: 30px;
+}
+
+#Final-bill_amout {
+    font-size: 30px;
+}
+
+.tip-span {
+    font-size: 14px;
+}
+
+.final-amout label {
+    font-size: 14px;
+  
+}
+.v{
+    padding-left:20px ;
+    height:35vh;
+    
+}
+button {
+    padding-top: 5px;
+    padding-left: 30px;
+    padding-right: 30px;
+    padding-bottom: 5px;
+    font-size: 14px;
+}
+
+#check {
+    position: absolute;
+    top: 85%;
+    left: 35%;
+  
+}
+
+#resest {
+      position: absolute;
+    top: 85%;
+    left: 35%;
+  
+      display: none;
+}
+}
